@@ -159,9 +159,6 @@
 		"class<io.github.kolunmi.Bazaar>": " ",
 		"title<^Bazaar$>": " ",
 
-		"class<com.gabm.satty>": " ",
-		"title<^satty$>": " ",
-
 		"class<[Bb]ox[Bb]uddy|io.github.dvlv.boxbuddy|io.github.dvlv.BoxBuddy>": " ",
 		"title<.*BoxBuddy.*>": " ",
 
